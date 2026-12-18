@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+boto3
+strands-agents
+google-genai
+opencv-python-headless
+pydantic
+requests
+python-multipart
